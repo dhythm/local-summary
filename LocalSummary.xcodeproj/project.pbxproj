@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		D1D1D1D1D1D1D1D1D1D1001A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D1D1D1D1D1D1D1D1D1D10001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D1D1D1D1D1D1D1D1D1D10007;
+			remoteInfo = LocalSummary;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		D1D1D1D1D1D1D1D1D1D10004 /* LocalSummary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocalSummary.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1D1D1D1D1D1D1D1D1D10011 /* LocalSummaryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LocalSummaryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -29,10 +40,22 @@
 			path = LocalSummary;
 			sourceTree = "<group>";
 		};
+		D1D1D1D1D1D1D1D1D1D10012 /* LocalSummaryTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LocalSummaryTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		D1D1D1D1D1D1D1D1D1D10009 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1D1D1D1D1D1D1D1D1D10015 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -46,6 +69,7 @@
 			isa = PBXGroup;
 			children = (
 				D1D1D1D1D1D1D1D1D1D10005 /* LocalSummary */,
+				D1D1D1D1D1D1D1D1D1D10012 /* LocalSummaryTests */,
 				D1D1D1D1D1D1D1D1D1D10003 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -54,6 +78,7 @@
 			isa = PBXGroup;
 			children = (
 				D1D1D1D1D1D1D1D1D1D10004 /* LocalSummary.app */,
+				D1D1D1D1D1D1D1D1D1D10011 /* LocalSummaryTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -83,6 +108,29 @@
 			productReference = D1D1D1D1D1D1D1D1D1D10004 /* LocalSummary.app */;
 			productType = "com.apple.product-type.application";
 		};
+		D1D1D1D1D1D1D1D1D1D10013 /* LocalSummaryTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1D1D1D1D1D1D1D1D1D10017 /* Build configuration list for PBXNativeTarget "LocalSummaryTests" */;
+			buildPhases = (
+				D1D1D1D1D1D1D1D1D1D10014 /* Sources */,
+				D1D1D1D1D1D1D1D1D1D10015 /* Frameworks */,
+				D1D1D1D1D1D1D1D1D1D10016 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D1D1D1D1D1D1D1D1D1D1001B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D1D1D1D1D1D1D1D1D1D10012 /* LocalSummaryTests */,
+			);
+			name = LocalSummaryTests;
+			packageProductDependencies = (
+			);
+			productName = LocalSummaryTests;
+			productReference = D1D1D1D1D1D1D1D1D1D10011 /* LocalSummaryTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -95,6 +143,10 @@
 				TargetAttributes = {
 					D1D1D1D1D1D1D1D1D1D10007 = {
 						CreatedOnToolsVersion = 26.0;
+					};
+					D1D1D1D1D1D1D1D1D1D10013 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = D1D1D1D1D1D1D1D1D1D10007;
 					};
 				};
 			};
@@ -114,12 +166,20 @@
 			projectRoot = "";
 			targets = (
 				D1D1D1D1D1D1D1D1D1D10007 /* LocalSummary */,
+				D1D1D1D1D1D1D1D1D1D10013 /* LocalSummaryTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		D1D1D1D1D1D1D1D1D1D1000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1D1D1D1D1D1D1D1D1D10016 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -136,7 +196,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D1D1D1D1D1D1D1D1D1D10014 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D1D1D1D1D1D1D1D1D1D1001B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D1D1D1D1D1D1D1D1D1D10007 /* LocalSummary */;
+			targetProxy = D1D1D1D1D1D1D1D1D1D1001A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		D1D1D1D1D1D1D1D1D1D1000C /* Debug */ = {
@@ -304,6 +379,32 @@
 			};
 			name = Release;
 		};
+		D1D1D1D1D1D1D1D1D1D10018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dhythm.LocalSummaryTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LocalSummary.app/Contents/MacOS/LocalSummary";
+			};
+			name = Debug;
+		};
+		D1D1D1D1D1D1D1D1D1D10019 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dhythm.LocalSummaryTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LocalSummary.app/Contents/MacOS/LocalSummary";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -321,6 +422,15 @@
 			buildConfigurations = (
 				D1D1D1D1D1D1D1D1D1D1000F /* Debug */,
 				D1D1D1D1D1D1D1D1D1D10010 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D1D1D1D1D1D1D1D1D1D10017 /* Build configuration list for PBXNativeTarget "LocalSummaryTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1D1D1D1D1D1D1D1D1D10018 /* Debug */,
+				D1D1D1D1D1D1D1D1D1D10019 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
